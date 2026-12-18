@@ -15,6 +15,7 @@ int main()
     hour = atoi(hour_str);
     min = atoi(min_str);
 
-    printf("Time is %.2d:%d", hour, min);
+    printf("Time is %.2d:%.2d", hour, min);
     return 0;
+    
 }
